@@ -1,1 +1,2 @@
-this is where we add info as to what content we want Jed to add
+## Welcome to the Ideas Page!
+This is where various contributors have suggested game mechanics.
