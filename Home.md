@@ -1,2 +1,2 @@
-Welcome to the Lethos wiki!
-this is where we suggest what we want Jed to add to Lethos.
+## Welcome to the Lethos Wiki!
+### This is where you can learn almost all about Lethos!
